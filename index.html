@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     <select class="sort">
+        <option value="abs">A-Z</option>
+        <option value="desc">Z-A</option>
+    </select>
+    <select class="status">
+        <option value="all">All</option>
+        <option value="true">Active</option>
+        <option value="false">Inactive</option>
+    </select>
+    <input type="text" class="search">
+    <button class="btnAdd">Add User</button>
+    <dialog class="addDialog">
+        <form class="addForm">
+            <input type="text" name="image" placeholder="image">
+            <input type="text" name="name" placeholder="name">
+            <input type="text" name="age" placeholder="age">
+            <input type="text" name="email" placeholder="email">
+            <input type="text" name="job" placeholder="job">
+            <select name="status">
+                <option value="true">Active</option>
+                <option value="false">Inactive</option>
+            </select>
+            <button type="submit">Add</button>
+            <button class="closebtnadd" type="button">Close</button>
+        </form>
+    </dialog>
+
+    <dialog class="editDialog">
+        <form class="editForm">
+            <input type="text" name="image" placeholder="image">
+            <input type="text" name="name" placeholder="name">
+            <input type="text" name="age" placeholder="age">
+            <input type="text" name="email" placeholder="email">
+            <input type="text" name="job" placeholder="job">
+            <select name="status">
+                <option value="true">Active</option>
+                <option value="false">Inactive</option>
+            </select>
+            <button type="submit">Edit</button>
+            <button type="button" class="btnClose">Close</button>
+        </form>
+    </dialog>
+
+    <table>
+        <tr>
+            <th>avatar</th>
+            <th>name</th>
+            <th>age</th>
+            <th>email</th>
+            <th>job</th>
+            <th>status</th>
+            <th>actions</th>
+        </tr>
+        <tbody class="tablebody"></tbody>
+    </table> 
+
+    <dialog class="infoDialog">
+        <img class="avatarInfo" src=""></img>
+        <p> name:<span class="nameInfo"></span></p>
+        <p> age:<span class="ageInfo"></span></p>
+        <p> email:<span class="emailInfo"></span></p>
+        <p> job:<span class="jobInfo"></span></p>
+        <p> status:<span class="statusInfo"></span></p>
+        <button class="infoclose">close</button>
+    </dialog>
+
+    <div class="pagination">
+        <button class="prev">Prev</button>
+        <h3 class="innerPage"></h3>
+        <button class="next">Next</button>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
